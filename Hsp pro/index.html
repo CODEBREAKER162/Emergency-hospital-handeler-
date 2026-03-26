@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Hospital Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+Hospital Management System
+</header>
+
+<div class="container">
+
+<div class="sidebar">
+
+<a onclick="showPage('admin')">Admin Dashboard</a>
+<a onclick="showPage('doctor')">Doctor Portal</a>
+<a onclick="showPage('patient')">Patient Portal</a>
+<a onclick="showPage('pharmacy')">Pharmacy</a>
+
+</div>
+
+<div class="main">
+
+<!-- ADMIN -->
+
+<div id="admin" class="page">
+
+<h2>Admin Dashboard</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Doctors</h3>
+<p id="doctorCount"></p>
+</div>
+
+<div class="card">
+<h3>Total Patients</h3>
+<p id="patientCount"></p>
+</div>
+
+<div class="card">
+<h3>Appointments</h3>
+<p id="appointmentCount"></p>
+</div>
+
+<div class="card">
+<h3>Revenue</h3>
+<p id="revenue"></p>
+</div>
+
+</div>
+
+<h3>Doctors List</h3>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Specialization</th>
+</tr>
+
+<tbody id="doctorTable"></tbody>
+
+</table>
+
+</div>
+
+<!-- DOCTOR -->
+
+<div id="doctor" class="page">
+
+<h2>Doctor Portal</h2>
+
+<h3>Appointments</h3>
+
+<table>
+
+<tr>
+<th>Patient</th>
+<th>Time</th>
+<th>Status</th>
+</tr>
+
+<tbody id="appointmentTable"></tbody>
+
+</table>
+
+</div>
+
+<!-- PATIENT -->
+
+<div id="patient" class="page">
+
+<h2>Patient Portal</h2>
+
+<h3>Book Appointment</h3>
+
+<form id="appointmentForm">
+
+<input type="text" placeholder="Patient Name" required>
+<input type="date" required>
+
+<button type="submit">Book Appointment</button>
+
+</form>
+
+<h3>Billing History</h3>
+
+<table>
+
+<tr>
+<th>Bill ID</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>₹1500</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>₹800</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- PHARMACY -->
+
+<div id="pharmacy" class="page">
+
+<h2>Pharmacy Inventory</h2>
+
+<table>
+
+<tr>
+<th>Medicine</th>
+<th>Stock</th>
+<th>Expiry</th>
+</tr>
+
+<tbody id="medicineTable"></tbody>
+
+</table>
+
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
